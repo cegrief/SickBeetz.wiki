@@ -1,7 +1,7 @@
 #Welcome to the SickBeetz wiki!
 ##Installation Instructions
 ###Setup Script
-SickBeetz's setup script currently supports Ubuntu and Fedora/RHEL
+SickBeetz's setup script currently supports Ubuntu and Fedora/RHEL. If you are using another platform, please follow the Alternate Instructions.
 
 1. Clone this repository into the directory of your choice
 
@@ -16,6 +16,8 @@ SickBeetz's setup script currently supports Ubuntu and Fedora/RHEL
 5. Start the server: `pm2 start app.js`
 
 ###Alternate Instructions
+If you are using an operating system other than Ubuntu and Fedora/RHEL, you should follow these instructions
+
 1. Clone this repository into the directory of your choice
 1. Update the system with your package manager of choice:
  - install gcc
