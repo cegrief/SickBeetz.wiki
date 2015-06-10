@@ -3,13 +3,13 @@
 ##Installation Instructions
 ###Setup Script
 SickBeetz's setup script currently supports Ubuntu and Fedora/RHEL
-1. Clone this repository into the directory of your choice
-2. Run the setup script:
+1.Clone this repository into the directory of your choice
+2.Run the setup script:
  - for Ubuntu `sudo bash setupUbuntu.sh`
  - for Fedora/RHEL `sudo bash setupRH.sh`
-3. Restart your terminal
-4. navigate to the SickBeetz/web directory
-5. Start the server `pm2 start app.js`
+3.Restart your terminal
+4.navigate to the SickBeetz/web directory
+5.Start the server `pm2 start app.js`
 
 ###Alternate Instructions
 1.Update the system with your package manager of choice
