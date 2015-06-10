@@ -6,14 +6,14 @@ SickBeetz's setup script currently supports Ubuntu and Fedora/RHEL
 1. Clone this repository into the directory of your choice
 
 2. Run the setup script:
- - for Ubuntu `sudo bash setupUbuntu.sh`
- - for Fedora/RHEL `sudo bash setupRH.sh`
+ - for Ubuntu: `sudo bash setupUbuntu.sh`
+ - for Fedora/RHEL: `sudo bash setupRH.sh`
 
 3. Restart your terminal
 
-4. navigate to the SickBeetz/web directory
+4. Navigate to the SickBeetz/web directory
 
-5. Start the server `pm2 start app.js`
+5. Start the server: `pm2 start app.js`
 
 ###Alternate Instructions
 1. Update the system with your package manager of choice:
@@ -31,14 +31,14 @@ SickBeetz's setup script currently supports Ubuntu and Fedora/RHEL
 
 4. Install [Miniconda](http://conda.pydata.org/miniconda.html)
 
-5. Install python dependencies
+5. Install python dependencies:
  - `conda install numpy`
  - `conda install scipy`
  - `conda install matplotlib`
  - `conda install scikit-learn`
  - `pip install librosa`
 
-5. Forward port 80 to port 5000
+5. Forward port 80 to port 5000:
  - `sudo iptables –A INPUT –i eth0 –p tcp –dport 80 –j ACCEPT`
  - `sudo iptables –A INPUT –i eth0 –p tcp –dport 5000 –j ACCEPT`
  - `sudo iptables -A PREROUTING -t nat -i eth0 -p tcp --dport 80 -j REDIRECT --to-port 5000`
@@ -47,5 +47,5 @@ SickBeetz's setup script currently supports Ubuntu and Fedora/RHEL
 
 ##Testing Installation
 1. Visit your VM Public IP address (ensure that port 80 is open). You should see the following screen: ![](http://imgur.com/jIrpGUw.png)
-2. Input an audio file or beatbox into the system
-3. Click submit and wait for your response (on first load, the app will take a while to update the classifier)
+2. Input an audio file to the system
+3. Click submit and wait for the response (on first load, the app will take a while to update the classifier, subsequent requests will be much faster)
