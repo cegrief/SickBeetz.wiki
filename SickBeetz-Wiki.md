@@ -3,6 +3,7 @@
 ##Installation Instructions
 ###Setup Script
 SickBeetz's setup script currently supports Ubuntu and Fedora/RHEL
+1. Asdf
 1. Clone this repository into the directory of your choice
 2. Run the setup script:
  - for Ubuntu `sudo bash setupUbuntu.sh`
