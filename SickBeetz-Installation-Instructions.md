@@ -24,7 +24,8 @@ SickBeetz's setup script currently supports Ubuntu and Fedora/RHEL
 
 2. Install [NodeJS](http://nodejs.org/)
 
-3. Install node dependencies in the web folder:
+3. Install node dependencies from inside of the web folder:
+ - `cd web`
  - `npm install`
  - `npm install pm2 -g`
  - `npm install bower -g`
