@@ -43,8 +43,8 @@ If you are using an operating system other than Ubuntu and Fedora/RHEL, you shou
  - `pip install librosa`
 
 5. Forward port 80 to port 5000:
- - `sudo iptables –A INPUT –i eth0 –p tcp –dport 80 –j ACCEPT`
- - `sudo iptables –A INPUT –i eth0 –p tcp –dport 5000 –j ACCEPT`
+ - `sudo iptables –A INPUT –i eth0 –p tcp -–dport 80 –j ACCEPT`
+ - `sudo iptables –A INPUT –i eth0 –p tcp -–dport 5000 –j ACCEPT`
  - `sudo iptables -A PREROUTING -t nat -i eth0 -p tcp --dport 80 -j REDIRECT --to-port 5000`
 
 6. Start the app from the web folder: `pm2 start app.js`
