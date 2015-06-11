@@ -53,3 +53,6 @@ If you are using an operating system other than Ubuntu and Fedora/RHEL, you shou
 1. Visit your VM Public IP address (ensure that port 80 is open). You should see the following screen: ![](http://imgur.com/jIrpGUw.png)
 2. Input an audio file to the system
 3. Click submit and wait for the response (on first load, the app will take a while to update the classifier, subsequent requests will be much faster)
+###Stopping the server
+To stop the server: `pm2 stop 0` or `pm2 kill`. 
+The first will stop the server but leave pm2 running for other servers you may have. The second will stop pm2 altogether.
